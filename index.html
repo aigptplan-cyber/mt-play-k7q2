@@ -369,12 +369,12 @@ body.wide .act kbd{font-family:var(--ui); font-size:9.5px; color:var(--ink-soft)
 
 <script>
 "use strict";
-window.MT_VER="1.7.9";
+window.MT_VER="1.7.10";
 "use strict";
 /* ============================================================
    素材
    ============================================================ */
-const ATLAS_SRC = "a2.webp?v=179";
+const ATLAS_SRC = "a2.webp?v=1710";
 const SP_RAW = {"smile":[1692,1917,213,195],"side":[0,2894,183,191],"joy":[1397,4390,195,176],"squish":[1702,3277,196,186],"back":[1527,1298,199,205],"oh":[1590,1717,206,197],"relax":[208,5100,205,173],"excited":[587,4569,191,176],"angry":[654,4210,189,177],"sleep":[1301,8859,192,137],"love":[0,4747,194,175],"worry":[264,4210,193,178],"doya":[0,4924,196,174],"blank":[949,5795,185,169],"laugh":[940,6644,184,164],"strain":[1394,8257,180,150],"lovelove":[0,5275,188,172],"dizzy":[0,8101,171,154],"amaama":[994,9386,53,50],"cry3":[803,8713,151,143],"back_nohat":[683,3654,190,184],"braid":[566,9270,32,85],"cry3_burnt":[0,2313,223,192],"cry3_nohat":[1334,7466,190,157],"cry3_nohat_nobraid":[0,7466,192,158],"cry3_torn":[1085,2894,213,188],"dead":[1354,6137,185,167],"dead2":[342,6476,185,166],"hat":[1464,9001,209,133],"side_nohat":[556,6811,177,164],"sleep_nohat":[594,7305,194,159],"smile_nohat":[0,7305,196,159],"smile_nohat_nobraid":[1446,7142,197,160],"worry_nohat":[1526,7466,189,157],"mv_backDR_1":[1328,3087,192,187,-0.4],"mv_backDR_2":[1300,2894,190,188,0.0],"mv_backDR_3":[225,2313,198,192,4.3],"mv_backDR_4":[1817,2313,189,192,7.0],"mv_backR_1":[1522,3087,192,187,-0.4],"mv_backR_2":[1492,2894,190,188,0.0],"mv_backR_3":[425,2313,198,192,4.3],"mv_backR_4":[0,2507,189,192,7.0],"r:back_nohat":[970,6137,190,167],"r:braid":[529,9270,35,85],"r:cry3":[546,9001,151,135],"r:cry3_burnt":[699,9001,151,135],"r:cry3_nohat":[1810,8101,190,153],"r:cry3_nohat_nobraid":[1385,8412,192,149],"r:cry3_torn":[852,9001,151,135],"r:hat":[179,7943,230,155],"r:nbf|back_nohat":[1162,6137,190,167],"r:nbf|cry3":[1005,9001,151,135],"r:nbf|cry3_burnt":[1158,9001,151,135],"r:nbf|cry3_nohat":[0,8257,190,153],"r:nbf|cry3_torn":[1311,9001,151,135],"r:nbf|side":[1822,5449,175,171],"r:nbf|side_nohat":[191,7626,177,157],"r:nbf|sleep":[0,9270,193,114],"r:nbf|sleep_nohat":[805,7943,194,154],"r:nbf|smile":[1512,4747,200,174],"r:nbf|smile_nohat":[743,7466,196,157],"r:nbf|worry":[1197,7943,193,154],"r:nbf|worry_nohat":[774,7785,189,156],"r:side":[0,5622,175,171],"r:side_nohat":[370,7626,177,157],"r:sleep":[195,9270,193,114],"r:sleep_nohat":[1001,7943,194,154],"r:smile":[1714,4747,200,174],"r:smile_nohat":[941,7466,196,157],"r:smile_nohat_nobraid":[411,7943,197,155],"r:worry":[1392,7943,193,154],"r:worry_nohat":[965,7785,189,156],"nb|angry":[845,4210,189,177,0,0],"nb|back_nohat":[371,9386,42,59,0,98],"nb|blank":[1136,5795,185,169,0,0],"nb|crawl":[51,9386,67,62,4,91],"nb|cry3":[956,8713,151,143,0,0],"nb|cry3_burnt":[1525,6307,55,167,152,23],"nb|cry3_nohat":[390,9270,43,93,147,63],"nb|cry3_torn":[1433,6307,90,167,116,21],"nb|dizzy":[173,8101,171,154,0,0],"nb|doya":[198,4924,196,174,0,0],"nb|doze":[1226,9270,107,79,2,87],"nb|excited":[780,4569,191,176,0,0],"nb|hide":[1769,9001,179,129,0,0],"nb|joy":[1594,4390,195,176,0,0],"nb|laugh":[1126,6644,184,164,0,0],"nb|love":[196,4747,194,175,0,0],"nb|lovelove":[190,5275,188,172,0,0],"nb|mv_backDL_1":[1801,6811,150,163,13,20],"nb|mv_backDL_2":[224,9386,49,59,10,124],"nb|mv_backDL_3":[793,9270,49,84,14,104],"nb|mv_backDL_4":[275,9386,46,59,16,131],"nb|mv_backDR_1":[1002,8859,43,139,4,48],"nb|mv_backDR_2":[1609,9270,49,77,7,111],"nb|mv_backDR_3":[415,9386,47,58,6,134],"nb|mv_backDR_4":[1723,9001,44,132,8,60],"nb|mv_backL_1":[0,6977,149,163,14,20],"nb|mv_backL_2":[1558,9270,49,78,19,105],"nb|mv_backL_3":[844,9270,49,84,14,104],"nb|mv_backL_4":[323,9386,46,59,16,131],"nb|mv_backR_1":[1047,8859,43,139,4,48],"nb|mv_backR_2":[895,9270,40,84,0,104],"nb|mv_backR_3":[1023,9270,51,81,10,111],"nb|mv_backR_4":[1675,9001,46,132,6,60],"nb|mv_back_1":[106,8713,183,143,7,52],"nb|mv_back_2":[658,9386,45,53,1,133],"nb|mv_back_3":[1076,9270,50,81,8,111],"nb|mv_back_4":[1020,8257,46,153,3,50],"nb|mv_front_1":[1128,9270,47,80,144,111],"nb|mv_front_2":[1444,9270,55,78,129,107],"nb|mv_front_3":[120,9386,50,62,140,93],"nb|mv_front_4":[1754,9270,52,67,143,105],"nb|mv_jump":[1660,9270,45,76,80,82],"nb|mv_side_1":[1952,9270,49,65,68,91],"nb|mv_side_2":[771,9386,61,52,55,125],"nb|mv_side_3":[464,9386,52,57,39,81],"nb|mv_side_4":[1862,9270,43,67,43,76],"nb|mv_turn_1":[1049,9386,52,50,52,130],"nb|oh":[1798,1717,206,197,0,0],"nb|puku3":[0,8564,156,147,0,0],"nb|relax":[415,5100,205,173,0,0],"nb|side":[435,9270,92,89,14,97],"nb|sing":[192,8257,172,153,0,0],"nb|sleep":[705,9386,64,52,118,84],"nb|sleep_nohat":[0,8713,104,144,81,13],"nb|smile":[0,2116,213,195,0,0],"nb|smile_nohat":[1793,8713,92,142,100,13],"nb|squish":[0,3466,196,186,0,0],"nb|strain":[1576,8257,180,150,0,0],"nb|tilt":[151,6977,176,162,0,0],"nb|worry":[459,4210,193,178,0,0],"nb|worry_nohat":[741,9270,50,84,134,71],"kzpero1":[530,6644,205,164],"kzpero2":[737,6644,201,164],"dentart1":[342,9001,202,135],"dentart2":[1709,4569,250,175],"dentart3":[0,847,331,226],"r:kzpero1":[1139,7466,193,157],"r:kzpero2":[540,7466,201,157],"p_bfly1":[600,9270,81,84],"p_bfly2":[683,9270,56,84],"p_cater":[1157,9386,72,42],"p_hopper":[572,9386,84,54],"p_acorn":[897,9386,41,52],"p_chestnut":[940,9386,52,51],"p_grass":[937,9270,84,81],"p_wxdev":[1814,9139,150,120],"p_shell_f":[1186,4924,240,173],"p_shell_s":[1314,599,240,233],"p_kota_f":[212,3654,260,184],"p_kota_s":[350,6137,220,167],"p_desk":[1071,599,241,240],"p_board":[195,599,247,245],"p_harisen":[0,599,193,246],"p_trap_open":[1080,1298,233,211],"p_trap_shut":[684,1512,212,202],"p_lie_up":[342,1075,300,215],"p_lie_dn":[684,1717,300,197],"p_bind_board":[1248,8564,360,144],"p_lie_up2":[0,340,420,257],"p_lie_up3":[753,0,440,309],"p_lie_dn_hat":[986,1717,300,197],"p_tsu_b":[444,599,246,245],"p_kocha_s":[1556,599,406,232],"p_kocha_b":[692,599,377,243],"p_takadai":[0,0,751,338],"dl_kocha_burst":[1380,3466,340,185],"dl_kocha_char":[188,6644,340,164],"dl_kocha_dry":[760,5275,340,171],"dl_kocha_flat":[362,9139,340,128],"dl_kocha_frost":[979,2116,340,194],"dl_kocha_halves":[692,8101,340,153],"dl_kocha_squash":[1472,9139,340,124],"dl_kocha_vomit":[735,6811,340,163],"dl_maricha_burst":[1240,1512,340,198],"dl_maricha_char":[1321,2116,340,192],"dl_maricha_dry":[1359,847,340,221],"dl_maricha_flat":[1109,8713,340,142],"dl_maricha_frost":[396,1298,340,211],"dl_maricha_halves":[1582,6307,340,166],"dl_maricha_squash":[899,7626,340,156],"dl_maricha_vomit":[675,847,340,223],"dl_reimu_char":[416,1917,340,196],"dl_reimu_dry":[184,5966,340,168],"dl_reimu_flat":[1495,8859,340,136],"dl_reimu_frost":[1113,4026,340,180],"dl_reimu_halves":[946,1075,340,214],"dl_reimu_squash":[762,7142,340,160],"dl_reimu_vomit":[1582,1512,340,198],"dl_tsumuri_burst":[898,1512,340,199],"dl_tsumuri_char":[185,2894,340,190],"dl_tsumuri_dry":[333,847,340,224],"dl_tsumuri_flat":[1180,7305,340,158],"dl_tsumuri_frost":[844,340,340,254],"dl_tsumuri_halves":[1630,1075,340,212],"dl_tsumuri_squash":[1077,6811,340,163],"dl_tsumuri_vomit":[1701,847,340,221],"p_lie_dn_reimu":[915,3841,340,182],"p_lie_dn_reimu_hat":[1257,3841,340,182],"p_lie_dn_tsumuri":[1186,340,340,246],"p_lie_dn_tsumuri_hat":[1528,340,340,246],"p_lie_dn_kocha":[582,3277,340,186],"p_lie_dn_kocha_hat":[924,3277,340,186],"dl_reimu_burst":[0,1512,340,203],"angry_nohat":[1036,4210,189,177],"nb|angry_nohat":[1227,4210,189,177,0,0],"blank_nohat":[1323,5795,185,169],"nb|blank_nohat":[1510,5795,185,169,0,0],"dizzy_nohat":[346,8101,171,154],"nb|dizzy_nohat":[519,8101,171,154,0,0],"doya_nohat":[396,4924,196,174],"excited_nohat":[973,4569,191,176],"nb|excited_nohat":[1166,4569,191,176,0,0],"joy_nohat":[1791,4390,195,176],"nb|joy_nohat":[0,4569,195,176,0,0],"laugh_nohat":[1312,6644,184,164],"nb|laugh_nohat":[1498,6644,184,164,0,0],"love_nohat":[392,4747,194,175],"nb|love_nohat":[588,4747,194,175,0,0],"lovelove_nohat":[380,5275,188,172],"nb|lovelove_nohat":[570,5275,188,172,0,0],"oh_nohat":[0,1917,206,197],"nb|oh_nohat":[208,1917,206,197,0,0],"puku3_nohat":[158,8564,156,147],"nb|puku3_nohat":[316,8564,156,147,0,0],"relax_nohat":[622,5100,205,173],"sing_nohat":[366,8257,172,153],"nb|sing_nohat":[540,8257,172,153,0,0],"squish_nohat":[198,3466,196,186],"nb|squish_nohat":[396,3466,196,186,0,0],"strain_nohat":[1758,8257,180,150],"nb|strain_nohat":[0,8412,180,150,0,0],"tilt_nohat":[329,6977,176,162],"nb|tilt_nohat":[507,6977,176,162,0,0],"eat3_nohat":[896,8412,161,150],"doze_nohat":[1639,6476,175,166],"hide_nohat":[0,9139,179,129],"mv_jump_nohat":[1267,6307,164,167],"backwobble_nohat":[1090,6476,181,166],"crawl_nohat":[714,8257,151,153],"dead_nohat":[1541,6137,185,167],"dead2_nohat":[529,6476,185,166],"pero_nohat":[199,2701,196,191],"pero2_nohat":[793,2701,191,191],"suri_nohat":[1372,2701,190,191],"suri2_nohat":[1479,2507,197,191],"mv_front_1_nohat":[1496,1917,194,196],"mv_front_2_nohat":[1722,3466,225,185],"mv_front_3_nohat":[610,7943,193,155],"mv_front_4_nohat":[1386,5100,207,172],"mv_side_1_nohat":[1534,7785,182,156],"mv_side_2_nohat":[0,4210,262,178],"mv_side_3_nohat":[1092,8859,207,138],"mv_side_4_nohat":[649,8713,152,143],"mv_turn_1_nohat":[474,3654,207,184],"mv_turn_2_nohat":[527,2894,184,189],"nb|doze_nohat":[1335,9270,107,79,2,87],"nb|mv_front_1_nohat":[1177,9270,47,80,144,111],"nb|mv_front_2_nohat":[1501,9270,55,78,129,107],"nb|mv_front_3_nohat":[172,9386,50,62,140,93],"nb|mv_front_4_nohat":[1808,9270,52,67,143,105],"nb|mv_jump_nohat":[1707,9270,45,76,80,82],"nb|mv_side_1_nohat":[0,9386,49,65,68,91],"nb|mv_side_2_nohat":[834,9386,61,52,55,125],"nb|mv_side_3_nohat":[518,9386,52,57,39,81],"nb|mv_side_4_nohat":[1907,9270,43,67,43,76],"nb|mv_turn_1_nohat":[1103,9386,52,50,52,130],"mv_back_1_nohat":[1100,1917,196,196],"mv_back_2_nohat":[990,3466,193,186],"mv_back_3_nohat":[1425,2313,194,192],"mv_back_4_nohat":[0,1298,196,212],"mv_backL_1_nohat":[187,3841,180,183],"mv_backL_2_nohat":[1397,3654,185,183],"mv_backL_3_nohat":[576,3087,186,188],"mv_backL_4_nohat":[215,2116,189,195],"mv_backR_1_nohat":[1716,3087,192,187],"mv_backR_2_nohat":[1684,2894,190,188],"mv_backR_3_nohat":[625,2313,198,192],"mv_backR_4_nohat":[191,2507,189,192],"mv_backDL_1_nohat":[369,3841,180,183],"mv_backDL_2_nohat":[1584,3654,185,183],"mv_backDL_3_nohat":[764,3087,186,188],"mv_backDL_4_nohat":[406,2116,189,195],"mv_backDR_1_nohat":[0,3277,192,187],"mv_backDR_2_nohat":[0,3087,190,188],"mv_backDR_3_nohat":[825,2313,198,192],"mv_backDR_4_nohat":[382,2507,189,192],"mv_spin_1_nohat":[0,4026,185,182],"mv_spin_2_nohat":[0,4390,175,177],"mv_spin_3_nohat":[1152,4747,178,175],"mv_spin_4_nohat":[561,4026,182,182],"mv_spin_5_nohat":[1418,4210,178,177],"mv_spin_6_nohat":[1428,4924,206,173],"mv_spin_7_nohat":[529,5622,187,170],"mv_spin_8_nohat":[718,5622,168,170],"mv_spin_9_nohat":[1228,5622,165,170],"mv_spin_10_nohat":[875,3654,172,184],"r:angry_nohat":[1091,6977,192,161],"r:nbf|angry_nohat":[1285,6977,192,161],"r:blank_nohat":[1587,7943,192,154],"r:nbf|blank_nohat":[1781,7943,192,154],"r:dizzy_nohat":[1610,8564,175,144],"r:nbf|dizzy_nohat":[1787,8564,175,144],"r:doya_nohat":[790,7305,193,159],"r:nbf|doya_nohat":[985,7305,193,159],"r:excited_nohat":[1645,7142,190,160],"r:nbf|excited_nohat":[1837,7142,190,160],"r:joy_nohat":[572,6137,197,167],"r:nbf|joy_nohat":[771,6137,197,167],"r:laugh_nohat":[0,7785,193,156],"r:nbf|laugh_nohat":[195,7785,193,156],"r:love_nohat":[1717,7466,189,157],"r:nbf|love_nohat":[0,7626,189,157],"r:lovelove_nohat":[874,8564,185,146],"r:nbf|lovelove_nohat":[1061,8564,185,146],"r:oh_nohat":[1102,5275,203,171],"r:nbf|oh_nohat":[1307,5275,203,171],"r:puku3_nohat":[360,8859,156,140],"r:nbf|puku3_nohat":[518,8859,156,140],"r:relax_nohat":[198,7305,196,159],"r:nbf|relax_nohat":[396,7305,196,159],"r:sing_nohat":[0,8859,178,140],"r:nbf|sing_nohat":[180,8859,178,140],"r:squish_nohat":[1595,5100,197,172],"r:nbf|squish_nohat":[1794,5100,197,172],"r:strain_nohat":[291,8713,177,143],"r:nbf|strain_nohat":[470,8713,177,143],"r:tilt_nohat":[382,7142,188,161],"r:nbf|tilt_nohat":[572,7142,188,161],"r:eat3_nohat":[1068,8257,161,151],"r:nbf|eat3_nohat":[1231,8257,161,151],"r:doze_nohat":[182,8412,180,150],"r:nbf|doze_nohat":[364,8412,180,150],"r:hide_nohat":[1104,9139,182,126],"r:mv_jump_nohat":[549,7626,173,157],"r:nbf|mv_jump_nohat":[724,7626,173,157],"r:backwobble_nohat":[546,8412,173,150],"r:nbf|backwobble_nohat":[721,8412,173,150],"r:crawl_nohat":[1579,8412,170,147],"r:nbf|crawl_nohat":[1751,8412,170,147],"r:dead_nohat":[1034,8101,192,153],"r:dead2_nohat":[1228,8101,192,153],"r:pero_nohat":[378,5449,179,171],"r:pero2_nohat":[177,5622,174,171],"r:suri_nohat":[1102,5449,178,171],"r:suri2_nohat":[559,5449,179,171],"r:mv_front_1_nohat":[1266,3277,216,186],"r:nbf|mv_front_1_nohat":[1484,3277,216,186],"r:mv_front_2_nohat":[531,4390,228,176],"r:nbf|mv_front_2_nohat":[761,4390,228,176],"r:mv_front_3_nohat":[474,8564,198,146],"r:nbf|mv_front_3_nohat":[674,8564,198,146],"r:mv_front_4_nohat":[1522,7305,212,158],"r:nbf|mv_front_4_nohat":[1736,7305,212,158],"r:mv_side_1_nohat":[186,6811,183,164],"r:nbf|mv_side_1_nohat":[371,6811,183,164],"r:mv_side_2_nohat":[955,2507,260,191],"r:nbf|mv_side_2_nohat":[1217,2507,260,191],"r:mv_side_3_nohat":[704,9139,198,128],"r:nbf|mv_side_3_nohat":[904,9139,198,128],"r:mv_side_4_nohat":[676,8859,161,139],"r:nbf|mv_side_4_nohat":[839,8859,161,139],"r:mv_turn_1_nohat":[685,6977,201,161],"r:nbf|mv_turn_1_nohat":[888,6977,201,161],"r:mv_turn_2_nohat":[1697,5795,182,169],"r:nbf|mv_turn_2_nohat":[0,5966,182,169],"r:mv_back_1_nohat":[991,4390,201,176],"r:mv_back_2_nohat":[1729,5622,193,169],"r:mv_back_3_nohat":[792,4924,195,174],"r:mv_back_4_nohat":[594,3466,196,186],"r:mv_backL_1_nohat":[197,4569,193,176],"r:mv_backL_2_nohat":[1479,6977,190,161],"r:mv_backL_3_nohat":[1816,6476,186,165],"r:mv_backL_4_nohat":[1718,7785,177,156],"r:mv_backR_1_nohat":[1684,6644,184,164],"r:mv_backR_2_nohat":[555,6307,179,167],"r:mv_backR_3_nohat":[784,4747,182,175],"r:mv_backR_4_nohat":[0,5449,187,171],"r:mv_backDL_1_nohat":[0,7142,189,161],"r:mv_backDL_2_nohat":[1419,6811,189,163],"r:mv_backDL_3_nohat":[573,5795,186,169],"r:mv_backDL_4_nohat":[1244,5966,183,168],"r:mv_backDR_1_nohat":[1156,7785,187,156],"r:mv_backDR_2_nohat":[1512,5275,189,171],"r:mv_backDR_3_nohat":[1583,7626,194,156],"r:mv_backDR_4_nohat":[390,7785,190,156],"r:mv_spin_1_nohat":[1282,5449,178,171],"r:mv_spin_2_nohat":[1359,4569,173,176],"r:mv_spin_3_nohat":[917,6307,173,167],"r:mv_spin_4_nohat":[187,6307,182,167],"r:mv_spin_5_nohat":[868,5966,186,168],"r:mv_spin_6_nohat":[195,5795,187,169],"r:mv_spin_7_nohat":[0,6137,173,168],"r:mv_spin_8_nohat":[1036,5100,173,173],"r:mv_spin_9_nohat":[1614,5966,176,168],"r:mv_spin_10_nohat":[194,7466,171,158],"nbf|backwobble_nohat":[1273,6476,181,166],"nbf|hide_nohat":[181,9139,179,129],"nbf|mv_backDL_1_nohat":[551,3841,180,183],"nbf|mv_backDL_2_nohat":[1771,3654,185,183],"nbf|mv_backDL_3_nohat":[952,3087,186,188],"nbf|mv_backDL_4_nohat":[597,2116,189,195],"nbf|mv_backDR_1_nohat":[194,3277,192,187],"nbf|mv_backDR_2_nohat":[192,3087,190,188],"nbf|mv_backDR_3_nohat":[1025,2313,198,192],"nbf|mv_backDR_4_nohat":[573,2507,189,192],"nbf|mv_backL_1_nohat":[733,3841,180,183],"nbf|mv_backL_2_nohat":[0,3841,185,183],"nbf|mv_backL_3_nohat":[1140,3087,186,188],"nbf|mv_backL_4_nohat":[788,2116,189,195],"nbf|mv_backR_1_nohat":[388,3277,192,187],"nbf|mv_backR_2_nohat":[384,3087,190,188],"nbf|mv_backR_3_nohat":[1225,2313,198,192],"nbf|mv_backR_4_nohat":[764,2507,189,192],"nbf|mv_back_1_nohat":[1298,1917,196,196],"nbf|mv_back_2_nohat":[1185,3466,193,186],"nbf|mv_back_3_nohat":[1621,2313,194,192],"nbf|mv_back_4_nohat":[198,1298,196,212],"r:nbf|hide_nohat":[1288,9139,182,126],"r:nbf|mv_backDL_1_nohat":[191,7142,189,161],"r:nbf|mv_backDL_2_nohat":[1610,6811,189,163],"r:nbf|mv_backDL_3_nohat":[761,5795,186,169],"r:nbf|mv_backDL_4_nohat":[1429,5966,183,168],"r:nbf|mv_backDR_1_nohat":[1345,7785,187,156],"r:nbf|mv_backDR_2_nohat":[1703,5275,189,171],"r:nbf|mv_backDR_3_nohat":[1779,7626,194,156],"r:nbf|mv_backDR_4_nohat":[582,7785,190,156],"r:nbf|mv_backL_1_nohat":[392,4569,193,176],"r:nbf|mv_backL_2_nohat":[1671,6977,190,161],"r:nbf|mv_backL_3_nohat":[0,6644,186,165],"r:nbf|mv_backL_4_nohat":[0,7943,177,156],"r:nbf|mv_backR_1_nohat":[0,6811,184,164],"r:nbf|mv_backR_2_nohat":[736,6307,179,167],"r:nbf|mv_backR_3_nohat":[968,4747,182,175],"r:nbf|mv_backR_4_nohat":[189,5449,187,171],"r:nbf|mv_back_1_nohat":[1194,4390,201,176],"r:nbf|mv_back_2_nohat":[0,5795,193,169],"r:nbf|mv_back_3_nohat":[989,4924,195,174],"r:nbf|mv_back_4_nohat":[792,3466,196,186],"r:nbf|mv_spin_1_nohat":[1462,5449,178,171],"r:nbf|mv_spin_10_nohat":[367,7466,171,158],"r:nbf|mv_spin_2_nohat":[1534,4569,173,176],"r:nbf|mv_spin_3_nohat":[1092,6307,173,167],"r:nbf|mv_spin_4_nohat":[371,6307,182,167],"r:nbf|mv_spin_5_nohat":[1056,5966,186,168],"r:nbf|mv_spin_6_nohat":[384,5795,187,169],"r:nbf|mv_spin_7_nohat":[175,6137,173,168],"r:nbf|mv_spin_8_nohat":[1211,5100,173,173],"r:nbf|mv_spin_9_nohat":[1792,5966,176,168],"dl_maricha_burst_nohat":[0,1717,340,198],"dl_maricha_char_nohat":[1663,2116,340,192],"dl_maricha_dry_nohat":[0,1075,340,221],"dl_maricha_flat_nohat":[1451,8713,340,142],"dl_maricha_frost_nohat":[738,1298,340,211],"dl_maricha_halves_nohat":[0,6476,340,166],"dl_maricha_squash_nohat":[1241,7626,340,156],"dl_maricha_vomit_nohat":[1017,847,340,223],"dl_reimu_burst_nohat":[342,1512,340,203],"dl_reimu_char_nohat":[758,1917,340,196],"dl_reimu_dry_nohat":[526,5966,340,168],"dl_reimu_flat_nohat":[0,9001,340,136],"dl_reimu_frost_nohat":[1455,4026,340,180],"dl_reimu_halves_nohat":[1288,1075,340,214],"dl_reimu_squash_nohat":[1104,7142,340,160],"dl_reimu_vomit_nohat":[342,1717,340,198],"p_lie_dn_nohat":[1288,1717,300,197],"p_lie_up_nohat":[644,1075,300,215],"p_lie_up2_nohat":[422,340,420,257],"p_lie_up3_nohat":[1195,0,440,309],"p_lie_dn_reimu_nohat":[1599,3841,340,182],"nbf|eat3":[1059,8412,161,150],"nbf|dead":[1728,6137,185,167],"nbf|dead2":[716,6476,185,166],"nbf|pero":[397,2701,196,191],"nbf|pero2":[986,2701,191,191],"nbf|suri":[1564,2701,190,191],"nbf|suri2":[1678,2507,197,191],"nbf|dead2_nohat":[903,6476,185,166],"nbf|pero_nohat":[595,2701,196,191],"nbf|pero2_nohat":[1179,2701,191,191],"nbf|suri_nohat":[1756,2701,190,191],"r:nbf|dead_nohat":[1422,8101,192,153],"r:nbf|dead2_nohat":[1616,8101,192,153],"r:nbf|pero_nohat":[740,5449,179,171],"r:nbf|pero2_nohat":[353,5622,174,171],"r:nbf|suri_nohat":[1642,5449,178,171],"r:nbf|suri2_nohat":[921,5449,179,171],"nbf|relax_nohat":[829,5100,205,173],"nbf|doya_nohat":[594,4924,196,174],"nbf|eat3_nohat":[1222,8412,161,150],"nbf|dead_nohat":[0,6307,185,167],"nbf|crawl_nohat":[867,8257,151,153],"nbf|suri2_nohat":[0,2701,197,191],"nbf|mv_turn_2_nohat":[713,2894,184,189],"nbf|mv_spin_1_nohat":[187,4026,185,182],"nbf|mv_spin_2_nohat":[177,4390,175,177],"nbf|mv_spin_3_nohat":[1332,4747,178,175],"nbf|mv_spin_4_nohat":[745,4026,182,182],"nbf|mv_spin_5_nohat":[1598,4210,178,177],"nbf|mv_spin_6_nohat":[1636,4924,206,173],"nbf|mv_spin_10_nohat":[1049,3654,172,184],"bkx":[1315,1298,210,209],"r:bkx":[0,3654,210,185],"nbf|back":[1728,1298,199,205],"nbf|backwobble":[1456,6476,181,166],"nbf|mv_spin_1":[374,4026,185,182,-6.8],"nbf|mv_spin_2":[354,4390,175,177,-0.4],"nbf|mv_spin_4":[929,4026,182,182,-12.3],"nbf|mv_spin_5":[1778,4210,178,177,-15.7],"nbf|mv_spin_6":[0,5100,206,173,-4.7],"nbf|mv_spin_8":[888,5622,168,170,0.0],"nbf|mv_spin_9":[1395,5622,165,170,-0.4],"nbf|mv_spin_10":[1223,3654,172,184,-0.4],"nbf|mv_turn_2":[899,2894,184,189],"nbf|mv_spin_8_nohat":[1058,5622,168,170],"nbf|mv_spin_9_nohat":[1562,5622,165,170],"backwobble":[2576,70216,181,166],"crawl":[11997,70216,151,153],"doze":[2761,70216,175,166],"eat3":[13442,70216,161,150],"hide":[1406,70388,179,129],"mv_backDL_1":[4721,70000,180,183,0.0],"mv_backDL_2":[4905,70000,185,183,-1.9],"mv_backDL_3":[2688,70000,186,188,-2.3],"mv_backDL_4":[598,70000,189,195,0.0],"mv_backL_1":[5094,70000,180,183,0.0],"mv_backL_2":[5278,70000,185,183,-1.9],"mv_backL_3":[2878,70000,186,188,-2.3],"mv_backL_4":[791,70000,189,195,0.0],"mv_back_1":[200,70000,196,196,14.0],"mv_back_2":[3068,70000,193,186,8.6],"mv_back_3":[984,70000,194,192,0.0],"mv_back_4":[0,70000,196,212,-3.1],"mv_front_1":[400,70000,194,196],"mv_front_2":[4105,70000,225,185],"mv_front_3":[11408,70216,193,155],"mv_front_4":[9985,70000,207,172],"mv_jump":[914,70216,164,167],"mv_side_1":[9300,70216,182,156],"mv_side_2":[6220,70000,262,178],"mv_side_3":[1195,70388,207,138],"mv_side_4":[15977,70216,152,143],"mv_spin_1":[5845,70000,185,182,-6.8],"mv_spin_10":[4334,70000,172,184,-0.4],"mv_spin_2":[6486,70000,175,177,-0.4],"mv_spin_3":[8469,70000,178,175,-5.1],"mv_spin_4":[6034,70000,182,182,-12.3],"mv_spin_5":[6665,70000,178,177,-15.7],"mv_spin_6":[9421,70000,206,173,-4.7],"mv_spin_7":[13596,70000,187,170,1.3],"mv_spin_8":[13787,70000,168,170,0.0],"mv_spin_9":[13959,70000,165,170,-0.4],"mv_turn_1":[4510,70000,207,184],"mv_turn_2":[2500,70000,184,189],"pero":[1182,70000,196,191],"pero2":[1382,70000,191,191],"puku3":[14329,70216,156,147],"r:angry":[4636,70216,192,161],"r:back":[5467,70000,185,183],"r:backwobble":[13607,70216,173,150],"r:blank":[11605,70216,192,154],"r:crawl":[14489,70216,170,147],"r:dead":[12152,70216,192,153],"r:dead2":[12348,70216,192,153],"r:dizzy":[15619,70216,175,144],"r:doya":[6984,70216,193,159],"r:doze":[13784,70216,180,150],"r:eat3":[13112,70216,161,151],"r:excited":[6596,70216,190,160],"r:hide":[1993,70388,182,126],"r:joy":[1082,70216,197,167],"r:laugh":[9486,70216,193,156],"r:love":[8560,70216,189,157],"r:lovelove":[14837,70216,185,146],"r:mv_backDL_1":[4832,70216,189,161,-3.7],"r:mv_backDL_2":[4070,70216,189,163,2.4],"r:mv_backDL_3":[14128,70000,186,169,-0.9],"r:mv_backDL_4":[15656,70000,183,168,0.2],"r:mv_backDR_1":[9683,70216,187,156,2.5],"r:mv_backDR_2":[10598,70000,189,171,-5.1],"r:mv_backDR_3":[9874,70216,194,156,3.6],"r:mv_backDR_4":[10072,70216,190,156,1.1],"r:mv_backL_1":[6847,70000,193,176,-3.0],"r:mv_backL_2":[5025,70216,190,161,2.0],"r:mv_backL_3":[2940,70216,186,165,0.0],"r:mv_backL_4":[10266,70216,177,156,-2.6],"r:mv_backR_1":[3320,70216,184,164,0.8],"r:mv_backR_2":[1283,70216,179,167,1.4],"r:mv_backR_3":[8651,70000,182,175,1.2],"r:mv_backR_4":[10791,70000,187,171,4.6],"r:mv_back_1":[7044,70000,201,176,2.6],"r:mv_back_2":[14318,70000,193,169,3.4],"r:mv_back_3":[9023,70000,195,174,-1.5],"r:mv_back_4":[3265,70000,196,186,-1.5],"r:mv_front_1":[3465,70000,216,186],"r:mv_front_2":[7249,70000,228,176],"r:mv_front_3":[15026,70216,198,146],"r:mv_front_4":[7778,70216,212,158],"r:mv_jump":[8753,70216,173,157],"r:mv_side_1":[3508,70216,183,164],"r:mv_side_2":[1577,70000,260,191],"r:mv_side_3":[1589,70388,198,128],"r:mv_side_4":[865,70388,161,139],"r:mv_spin_1":[10982,70000,178,171,1.3],"r:mv_spin_10":[7994,70216,171,158,1.1],"r:mv_spin_2":[7481,70000,173,176,0.4],"r:mv_spin_3":[1466,70216,173,167,0.5],"r:mv_spin_4":[1643,70216,182,167,2.5],"r:mv_spin_5":[15843,70000,186,168,-1.7],"r:mv_spin_6":[14515,70000,187,169,-2.7],"r:mv_spin_7":[16033,70000,173,168,-7.3],"r:mv_spin_8":[9631,70000,173,173,0.2],"r:mv_spin_9":[0,70216,176,168,-1.2],"r:mv_turn_1":[5219,70216,201,161],"r:mv_turn_2":[14706,70000,182,169],"r:nbf|angry":[5424,70216,192,161],"r:nbf|back":[5656,70000,185,183],"r:nbf|backwobble":[13968,70216,173,150],"r:nbf|blank":[11801,70216,192,154],"r:nbf|crawl":[14663,70216,170,147],"r:nbf|dead":[12544,70216,192,153],"r:nbf|dead2":[12740,70216,192,153],"r:nbf|dizzy":[15798,70216,175,144],"r:nbf|doya":[7181,70216,193,159],"r:nbf|doze":[14145,70216,180,150],"r:nbf|eat3":[13277,70216,161,151],"r:nbf|excited":[6790,70216,190,160],"r:nbf|hide":[2179,70388,182,126],"r:nbf|joy":[1829,70216,197,167],"r:nbf|laugh":[10447,70216,193,156],"r:nbf|love":[8930,70216,189,157],"r:nbf|lovelove":[15228,70216,185,146],"r:nbf|mv_backDL_1":[5620,70216,189,161],"r:nbf|mv_backDL_2":[4263,70216,189,163],"r:nbf|mv_backDL_3":[14892,70000,186,169],"r:nbf|mv_backDL_4":[180,70216,183,168],"r:nbf|mv_backDR_1":[10644,70216,187,156],"r:nbf|mv_backDR_2":[11164,70000,189,171],"r:nbf|mv_backDR_3":[10835,70216,194,156],"r:nbf|mv_backDR_4":[11033,70216,190,156],"r:nbf|mv_backL_1":[7658,70000,193,176],"r:nbf|mv_backL_2":[5813,70216,190,161],"r:nbf|mv_backL_3":[3130,70216,186,165],"r:nbf|mv_backL_4":[11227,70216,177,156],"r:nbf|mv_backR_1":[3695,70216,184,164],"r:nbf|mv_backR_2":[2030,70216,179,167],"r:nbf|mv_backR_3":[8837,70000,182,175],"r:nbf|mv_backR_4":[11357,70000,187,171],"r:nbf|mv_back_1":[7855,70000,201,176],"r:nbf|mv_back_2":[15082,70000,193,169],"r:nbf|mv_back_3":[9222,70000,195,174],"r:nbf|mv_back_4":[3685,70000,196,186],"r:nbf|mv_front_1":[3885,70000,216,186],"r:nbf|mv_front_2":[8060,70000,228,176],"r:nbf|mv_front_3":[15417,70216,198,146],"r:nbf|mv_front_4":[8169,70216,212,158],"r:nbf|mv_jump":[9123,70216,173,157],"r:nbf|mv_side_1":[3883,70216,183,164],"r:nbf|mv_side_2":[1841,70000,260,191],"r:nbf|mv_side_3":[1791,70388,198,128],"r:nbf|mv_side_4":[1030,70388,161,139],"r:nbf|mv_spin_1":[11548,70000,178,171],"r:nbf|mv_spin_10":[8385,70216,171,158],"r:nbf|mv_spin_2":[8292,70000,173,176],"r:nbf|mv_spin_3":[2213,70216,173,167],"r:nbf|mv_spin_4":[2390,70216,182,167],"r:nbf|mv_spin_5":[367,70216,186,168],"r:nbf|mv_spin_6":[15279,70000,187,169],"r:nbf|mv_spin_7":[557,70216,173,168],"r:nbf|mv_spin_8":[9808,70000,173,173],"r:nbf|mv_spin_9":[734,70216,176,168],"r:nbf|mv_turn_1":[6007,70216,201,161],"r:nbf|mv_turn_2":[15470,70000,182,169],"r:nbf|oh":[11730,70000,203,171],"r:nbf|pero":[11937,70000,179,171],"r:nbf|pero2":[12120,70000,174,171],"r:nbf|puku3":[181,70388,156,140],"r:nbf|relax":[7378,70216,196,159],"r:nbf|sing":[341,70388,178,140],"r:nbf|squish":[10196,70000,197,172],"r:nbf|strain":[16133,70216,177,143],"r:nbf|suri":[12298,70000,178,171],"r:nbf|suri2":[12480,70000,179,171],"r:nbf|tilt":[6212,70216,188,161],"r:oh":[12663,70000,203,171],"r:pero":[12870,70000,179,171],"r:pero2":[13053,70000,174,171],"r:puku3":[523,70388,156,140],"r:relax":[7578,70216,196,159],"r:sing":[683,70388,178,140],"r:squish":[10397,70000,197,172],"r:strain":[0,70388,177,143],"r:suri":[13231,70000,178,171],"r:suri2":[13413,70000,179,171],"r:tilt":[6404,70216,188,161],"sing":[12936,70216,172,153],"suri":[2105,70000,190,191],"suri2":[2299,70000,197,191],"tilt":[4456,70216,176,162]};
 // しゅぞくごとの 絵：いまの しゅぞくの 接頭辞（れいみゅ＝"r:"）つきの 絵が あれば そちらを つかう
 let SPX = '';
@@ -10306,15 +10306,15 @@ function removeObject(o){
   save();
 }
 function noticeObj(o,key){
-  if(M.lifted || M.state==='sleep' || M.hover || M.state==='eat') return;
+  if(M.lifted || M.state==='sleep' || M.hover || M.state==='eat' || M.state==='naka') return;   // 11/24 nem1124_noticenaka：みんな で（うんうん たいそう など）の さいちゅう は きづかない（ぬけて 見に いって いた）
   setTimeout(()=>{
-    if(M.lifted || M.state==='sleep' || M.hover || !objById(o.id)) return;
+    if(M.lifted || M.state==='sleep' || M.hover || M.state==='naka' || !objById(o.id)) return;
     const p=objPos(o);
     M.face = p.x>M.x?1:-1; express('surprise',1); jump(220);
     say(key,{o:OBJ[o.type].name, cls:key==='newObj'?'shout':''});
     const s=sideOf(o, M.x<p.x?-1:1);
     // 11/9：めいれい「うんうん かたづけて」で はこんで いる とき（M.unJob）は 見に いかない（ここで いどうが かわると うんうんを おとして いた・t_v172_ununkata の ゆれ）
-    setTimeout(()=>{ if(!M.lifted && M.state!=='sleep' && !M.hover && !M.unJob && objById(o.id)) goTo(s.x, s.z, {fn:()=>{ setState('admire',3); M.face=objPos(o).x>M.x?1:-1; if(key==='newObj'){ const a=Object.keys(ACTS).find(k=>ACTS[k].obj===o.type); if(a) TRY_ACT=a; } }, label:OBJ[o.type].name+'を みに いってる', obj:o.id}, 50, 'hop'); }, 700);
+    setTimeout(()=>{ if(!M.lifted && M.state!=='sleep' && M.state!=='naka' && !M.hover && !M.unJob && objById(o.id)) goTo(s.x, s.z, {fn:()=>{ setState('admire',3); M.face=objPos(o).x>M.x?1:-1; if(key==='newObj'){ const a=Object.keys(ACTS).find(k=>ACTS[k].obj===o.type); if(a) TRY_ACT=a; } }, label:OBJ[o.type].name+'を みに いってる', obj:o.id}, 50, 'hop'); }, 700);
   }, 300);
 }
 function hitObject(p){
@@ -11292,12 +11292,15 @@ function kabiPaint(src, sx, sy, W, H, st){
   g.putImageData(img,0,0);
   return c;
 }
+const KABI_IMGID=new WeakMap(); let KABI_IMGN=0;
+function kabiImgId(im){ try{ if(!im || typeof im!=='object') return 0; let n=KABI_IMGID.get(im); if(!n){ n=++KABI_IMGN; KABI_IMGID.set(im,n); } return n; }catch(e){ return 0; } }
 const _kb_anyoDecor = anyoDecor;
 anyoDecor = function(A){
   const base=_kb_anyoDecor(A);
   const st = isDead() ? (S.dead && S.dead.cause==='kabi' ? 4 : 0) : kabiStage();
   if(!st) return base;
-  const key=`${SPX}|${A.sx}|${A.sy}|${A.sw}|${A.img===atlas?'a':'v'}|${base?'d':'-'}|${st}`;
+  // 11/23 bt_cd4d_1123_kabibox：かえた 絵（ぼうし なし など）は どれも sx=0・sy=0 なので、絵 ごと の 番号 を キー に 入れる（ぼうし あり の 絵 が でつづけた）
+  const key=`${SPX}|${A.sx}|${A.sy}|${A.sw}|${A.img===atlas?'a':'v'+kabiImgId(A.img)}|${base?'d':'-'}|${st}`;
   if(KABI_CACHE[key]) return KABI_CACHE[key];
   const c = base ? kabiPaint(base,0,0,base.width,base.height,st) : kabiPaint(A.img,A.sx,A.sy,A.sw,A.sh,st);
   const keys=Object.keys(KABI_CACHE); if(keys.length>120) delete KABI_CACHE[keys[0]];
@@ -15660,6 +15663,14 @@ function nakaUnInit(){
   let cx=(XMIN+XMAX)/2, z=FLOOR_TOP+(FLOOR_BOT-FLOOR_TOP)*.62;
   const n=N.mem.length, gap=Math.min(86,(XMAX-XMIN-80)/n), half=(n-1)/2*gap;
   if(t){ const p=objPos(t); cx=p.x; z=clamp(p.z+26, FLOOR_TOP+20, FLOOR_BOT-8); N.toilet=t; }
+  N.realT=t||null; N.smart={};
+  if(t){   // 11/24 x_tenni1122_req_taisotoilet：かしこい 子 は トイレ の 上 で、ほか の 子 は いた ところ で たいそう（Nexus「賢い子はトイレに行ってからうんうん体操をする」）
+    const p=objPos(t);
+    const sm=N.mem.filter(i=>{ let s=false; ykDo(i,()=>{ s=chance(smartToiletP()); }); return s; });   // ふつう の うんうん で トイレ へ いく わりあい（zz_v137a_board.js）を 1回 ふる
+    sm.forEach((i,k)=>{ N.smart[i]=1; N.pts[N.mem.indexOf(i)]=nakaLand({x:p.x+(k-(sm.length-1)/2)*34, z:z+(k%2)*6}); });
+    N.mem.forEach((i,k)=>{ if(N.smart[i]) return; const s0=N.start[i]||{x:cx, z}; N.pts[k]=nakaLand({x:s0.x, z:s0.z}); });
+    return;
+  }
   cx=clamp(cx, XMIN+half+50, XMAX-half-110);   // みぎの ボタンに かくれない ように
   N.mem.forEach((i,k)=>N.pts[k]=nakaLand({x:cx+(k-(n-1)/2)*gap, z}));
 }
@@ -15674,7 +15685,7 @@ function nakaUnTick(dt){
   if(t>=UN_T.pon)  once('pon', ()=>all('un3'));
   if(t>=UN_T.butt) once('butt',()=>all('un4'));
   if(t>=UN_T.poop) once('poop',()=>N.mem.forEach((i,k)=>setTimeout(()=>{ try{ ykDo(i, ()=>nakaUnPoop(N)); }catch(e){} }, k*260)));
-  N.mem.forEach((i,k)=>{ if(S.yk[i]) ykDo(i,()=>{ if(M.state!=='naka' || M.lifted || isDead()) return;
+  N.mem.forEach((i,k)=>{ if(S.yk[i]) ykDo(i,()=>{ if(M.state!=='naka' || M.lifted || isDead()){ if(M.state!=='naka' && N.kind==='un') (N.left=N.left||{})[i]=1; return; }
     M.unBack=0;
     const p=N.pts[k];
     if(t<UN_T.sway){ nakaWalk(p.x, p.z, 90, dt); if(t>UN_T.start-.6){ M.face=1; } return; }
@@ -15689,11 +15700,13 @@ function nakaUnTick(dt){
 }
 function nakaUnPoop(N){
   if(isDead() || nakaHeld()) return;
+  if((N.left||{})[YK_I]) return;   // 11/24：たいそう の とちゅう で ぬけた 子 は たいそう の うんうん を しない（あと で ふつう に うんうん する）
   const b=BY ? BY() : PS(), need=(S.poopNeed||0)>=18 || (b.benpi||0)>0;
   const ds=depthScale(M.z);
   if(!need){ fxText('ぷっ…', M.x, M.z-50*ds, {size:12, color:'#7d6852'}); N.noPoop=(N.noPoop||0)+1; M.unNo=1; return; }
   let uv=toUV(M.x+rnd(-4,4), Math.min(FLOOR_BOT-4, M.z+6)), onT=false;
-  if(N.toilet){ const p=objPos(N.toilet); if(Math.hypot(p.x-M.x,(p.z-M.z)*2)<200){ uv=toUV(p.x+rnd(-8,8), p.z+rnd(-1,2)); onT=true; } }
+  const useT = N.toilet && (N.toilet!==N.realT || (N.smart||{})[YK_I]);   // ほんとう の トイレ は かしこい 子 だけ（にだん の 穴 は いま の まま）
+  if(useT){ const p=objPos(N.toilet); if(Math.hypot(p.x-M.x,(p.z-M.z)*2)<200){ uv=toUV(p.x+rnd(-8,8), p.z+rnd(-1,2)); onT=true; } }
   S.poops.push({u:uv.u, v:uv.v, t:Date.now(), toilet:onT}); if(S.poops.length>8) S.poops.shift();
   S.poopNeed=0; if(b.benpi) b.benpi=0;
   fxText(pick(['でりゅ…！','すっきりー！','ぽろん']), M.x, M.z-56*ds, {size:14, color:'#7d6852'});
@@ -16548,11 +16561,21 @@ roomSlots = function(){ const out=[]; for(const h of rmSorted('house')) out.push
   roomGroups = function(){ const g=_rm_groups(); for(const k of Object.keys(g)) ROOM_NAME[k]=rmName(k); for(const k of roomSlots()) ROOM_NAME[k]=rmName(k); return g; }; }
 // スマホ：まどを ならべる（はばが たりなければ 2だんめへ）
 const RMPANEL={on:true, lbl:'✋☂ ふゆ -10℃'};
+const IPADWIN={on:true, min:100, max:220, step:10};   // 11/23 x_tenni1121_ipadwin rev 2（tenni 11/21「iPadでも水槽の中みれるようになってる！これウィンドウおおきくできないのかな」・Nexus ⑥4「設定でプレイヤーがスライダーで大きさ設定できるように」→ ⑦3「これでいい（入れる）」）：S.set.roomSc（%）
+function ipadwinPct(){ try{ const v=+((S && S.set && S.set.roomSc) || 100); return Math.max(IPADWIN.min, Math.min(IPADWIN.max, isFinite(v)?v:100)); }catch(e){ return 100; } }
 const IPADROOM={on:true};   // 11/19 x_tenni1119_ipadroom：false で 1.7.6 と 同じ   // 気温の 文字の いちばん 長い ときの はば（はかる ための 文）
 drawRoomPanels = function(groups){
   const kinds=roomSlots().filter(k=>groups[k] && groups[k].length).reverse(); if(!kinds.length) return;   // みぎから じゅんに おくので、ひだりの おうちが ひだりに くるように
   const g=ctx, k=scale*dpr; g.save(); g.setTransform(k,0,0,k,0,0);
-  const PW=150, PH=86; let x0=TANK.x1-100-PW, xmin=TANK.x0+8;
+  // 11/23 x_tenni1121_ipadwin rev 2：小窓 の 大きさ（せってい の %）。置ける はば に 入る 大きさ で 止める（スマホ たて は おてんき そうち・温度計 に かからない）
+  let wsc=IPADWIN.on ? ipadwinPct()/100 : 1;
+  if(wsc>1){ try{ let right=TANK.x1-100, left=TANK.x0+8;
+      if(RMPANEL.on && typeof wxDevRect==='function'){ const d=wxDevRect(); g.save(); g.font=`700 ${LK==='portrait'?Math.round(12*(typeof PORTRAIT_SC!=='undefined'?PORTRAIT_SC:1)):12}px sans-serif`; const lw=g.measureText(RMPANEL.lbl).width; g.restore();
+        const cz=(typeof camhudOn==='function' && camhudOn()), xr=Math.min(d.x, d.below ? d.x+d.w-lw : d.x)-14;
+        if((!IPADROOM.on || (!cz && d.x>(TANK.x0+TANK.x1)/2)) && isFinite(xr)) right=xr;
+        const t=(typeof thermoRect==='function') ? thermoRect() : null; if(t && !(IPADROOM.on && cz)) left=Math.max(left, t.x+t.w+12); }
+      wsc=Math.max(1, Math.min(wsc, (right-left)/150)); }catch(e){ wsc=1; } }
+  const PW=150*wsc, PH=86*wsc; let x0=TANK.x1-100-PW, xmin=TANK.x0+8;
   // 11/15 pl1115_roompanel（F21・遊ぶ人の目で見る係）：右上の おてんきさん装置と その下の 気温の 文字（右よせ・zz_v13b drawLamps）の 左に 10 あけて ならべる。
   //   左の 温度計（thermoRect）に かかる ときは 2だんめへ（いままでの 2だんめと 同じ）。RMPANEL.on=false で もとどおり
   try{ if(RMPANEL.on && typeof wxDevRect==='function'){ const d=wxDevRect(); g.save(); g.font=`700 ${LK==='portrait'?Math.round(12*(typeof PORTRAIT_SC!=='undefined'?PORTRAIT_SC:1)):12}px sans-serif`; const lw=g.measureText(RMPANEL.lbl).width; g.restore();
@@ -16564,16 +16587,16 @@ drawRoomPanels = function(groups){
   if(IPADROOM.on && x0<xmin) x0=TANK.x1-100-PW;
   let px=x0, py=TANK.glassTop+30;
   for(const kind of kinds){
-    if(px < xmin){ px=x0; py+=PH+30; }
+    if(px < xmin){ px=x0; py+=PH+30*wsc; }
     g.save(); g.shadowColor='rgba(40,25,10,.35)'; g.shadowBlur=8; g.shadowOffsetY=2;
-    g.fillStyle='#fdf6e6'; rr(g,px-4,py-18,PW+8,PH+22,10); g.fill(); g.restore();
-    g.strokeStyle='#c9a46a'; g.lineWidth=1.6; rr(g,px-4,py-18,PW+8,PH+22,10); g.stroke();
-    g.fillStyle='#6b4a2c'; g.font='bold 10px "Zen Maru Gothic",sans-serif'; g.textAlign='left'; g.fillText((rmBase(kind)==='cave'?'⛰ ':rmBase(kind)==='uwhouse'?'🫧 ':'🏠 ')+rmName(kind),px+3,py-6);
+    g.fillStyle='#fdf6e6'; rr(g,px-4,py-18*wsc,PW+8,PH+22*wsc,10); g.fill(); g.restore();
+    g.strokeStyle='#c9a46a'; g.lineWidth=1.6; rr(g,px-4,py-18*wsc,PW+8,PH+22*wsc,10); g.stroke();
+    g.fillStyle='#6b4a2c'; g.font=`bold ${Math.round(10*wsc)}px "Zen Maru Gothic",sans-serif`; g.textAlign='left'; g.fillText((rmBase(kind)==='cave'?'⛰ ':rmBase(kind)==='uwhouse'?'🫧 ':'🏠 ')+rmName(kind),px+3,py-6*wsc);
     g.save(); rr(g,px,py,PW,PH,6); g.clip(); g.translate(px,py);
     drawRoomInside(g,kind,groups[kind],PW,PH,(typeof ROOMWIDE==='object' && ROOMWIDE.on)?ROOMWIDE.pyk:.82);   // 11/14 rainact：まどは 150×86 の まま・子 .55
     g.restore();
     g.strokeStyle='#8a6440'; g.lineWidth=2; rr(g,px,py,PW,PH,6); g.stroke();
-    px -= PW+18;
+    px -= PW+18*wsc;
   }
   g.restore();
 };
@@ -23986,7 +24009,7 @@ function hogoAdopt(){
    ② 警告：公式で ない ウェブサイトで ひらかれた ときだけ、上に 小さな おしらせ（とじられる）
       公式＝ファイルを じかに ひらく（file:）／公式の ブラウザ版（aigptplan-cyber.github.io）／localhost
    ============================================================ */
-const SEC_MARK = 'mt-gh-179-22523304';                     // release.py が 配布ごとに おきかえる
+const SEC_MARK = 'mt-gh-1710-b8f48d01';                     // release.py が 配布ごとに おきかえる
 const SEC_OK_HOSTS = ['aigptplan-cyber.github.io', 'localhost', '127.0.0.1', ''];
 function secHost(){ return (window.__SEC_HOST!=null) ? window.__SEC_HOST : (location.protocol==='file:' ? '' : location.hostname); }
 function secOfficial(){ const h=secHost(); return SEC_OK_HOSTS.includes(h); }
@@ -30880,6 +30903,13 @@ openSettings = function(btn){
   row.innerHTML=`<span>おうち・どうくつの なかを みせる<small>${ROOM_PC?'なかに いる子を べつの ウインドウで みられます':'なかに いる子を すいそうの うえの まどで みせます'}。OFFだと いままでどおり</small></span><input class="sw" id="set-room" type="checkbox" ${roomOn()?'checked':''}>`;
   at.insertAdjacentElement('afterend', row);
   row.querySelector('#set-room').addEventListener('change',ev=>{ S.set.roomView=ev.target.checked; save(); if(!S.set.roomView){ try{ ROOM_WIN && ROOM_WIN.close(); }catch(e){} } });
+  // 11/23 x_tenni1121_ipadwin rev 2：小窓 の 大きさ（すいそう の うえ の まど の とき だけ・PC の べつ ウインドウ では 出さない）
+  if(!ROOM_PC && typeof ipadwinPct==='function' && !document.getElementById('set-roomsc')){
+    const r2=document.createElement('div'); r2.className='row';
+    r2.innerHTML=`<span>こまどの おおきさ<small>おうち・どうくつの なかを みせる まどの おおきさ</small></span><span style="display:flex;align-items:center;gap:6px"><input id="set-roomsc" type="range" min="${IPADWIN.min}" max="${IPADWIN.max}" step="${IPADWIN.step}" value="${ipadwinPct()}" style="width:120px"><b id="set-roomsc-v" style="min-width:3.2em;text-align:right;font-size:12px">${ipadwinPct()}％</b></span>`;
+    row.insertAdjacentElement('afterend', r2);
+    r2.querySelector('#set-roomsc').addEventListener('input',ev=>{ S.set.roomSc=+ev.target.value; document.getElementById('set-roomsc-v').textContent=S.set.roomSc+'％'; save(); });
+  }
 }; }
 
 // ── もと：zz_v139_bubsize.js:14
@@ -30906,7 +30936,7 @@ openSettings = function(){
       const anchor=document.getElementById('set-bubble')?.closest('.row') || document.getElementById('set-bgmvol')?.closest('.row');
       if(anchor && !document.getElementById('set-pack')){
         const d=document.createElement('div'); d.className='row'; d.id='set-pack'; d.style.flexWrap='wrap';
-        const list=PACKS.filter(p=>!p.removed).map(p=>`<span style="display:flex;align-items:center;gap:6px;margin:2px 0"><b style="font-size:13px">${escapeHtml(p.name)}</b><small>${escapeHtml(p.species.map(s=>SPECIES[s]?.name||s).join('・'))}</small><button type="button" class="btn" data-packdel="${escapeHtml(p.id)}" style="padding:2px 8px;font-size:11px">はずす</button></span>`).join('');
+        const list=PACKS.filter(p=>!p.removed).map(p=>`<span style="display:flex;align-items:center;gap:6px;margin:2px 0"><b style="font-size:13px">${escapeHtml(p.name)}${p.ver?`<span style="font-weight:400;font-size:.85em;color:#7a6450;margin-left:.5em">ver${escapeHtml(String(p.ver))}</span>`:''}</b><small>${escapeHtml(p.species.map(s=>SPECIES[s]?.name||s).join('・'))}</small><button type="button" class="btn" data-packdel="${escapeHtml(p.id)}" style="padding:2px 8px;font-size:11px">はずす</button></span>`).join('');
         d.innerHTML=`<span>ついかパック<small>BOOTH で かった パック（.mtpack）を いれます。いちど いれると つぎからも はいっています</small>${list?`<span style="display:flex;flex-direction:column;margin-top:4px">${list}</span>`:''}</span>
           <label class="btn" style="cursor:pointer">パックを よみこむ<input type="file" id="set-packfile" accept=".mtpack,.json,application/json" style="display:none"></label>`;
         anchor.after(d);
@@ -33500,7 +33530,7 @@ try{ if(YSHOP.beta) YSHOP.on=true; }catch(e){}
 try{ if(/[?&](yshop|ysf)=1(&|$)/.test(location.search||'')) YSHOP.on=true; }catch(e){}
 try{ if(!/[?&]yshop=0(&|$)/.test(location.search||'')){ const v=localStorage.getItem('mtYshop'); if(v==='1' || (v!=='0' && localStorage.getItem('mtYsf')==='1')) YSHOP.on=true; else if(v==='0') YSHOP.on=false; } else YSHOP.on=false; }catch(e){}
 const SH_START = 0;                   // はじめての おさいふ（おかねは うって はじめて はいる）
-const SH_SELL_DAY = 4;   /* 11/18 bt_502e1117_rare Nexus「4ひき」 */                // 1にちに かいとって もらえる かず
+const SH_SELL_DAY = Infinity;   /* 11/18 bt_502e1117_rare Nexus「4ひき」→ 11/23 nx1123_sellfree Nexus 13:35「1日に売れる数の上限削除」 */                // 1にちに かいとって もらえる かず
 // しゅぞくの もとね（円）。資料：通常種は やすい（れいむ・まりさは ねくずれ）・捕食種は ちゅうくらい・希少種は たかい・わさ種は ねが さがる・つむりは とても たかい
 // 10/16 Nexus Atelier「つむりが高すぎる意見がおおい」（X ナコスさん・ユシューさん「金策はつむり一択」）→ つむり 900→380・こちゃ 700→380・にとり 800→600
 const SH_BASE = {maricha:200, reimu:180, wasa:60, suijo:320, tsumuri:380, kocha:380,
@@ -36895,6 +36925,7 @@ const SETUI_ITEMS = [
   ['set-now',     'time',  null, 'すぐ朝・昼・夜にできます', 'いま じかん あさ ひる よる とばす'],
   ['set-wild',    'tank',  '草や虫が生える', '草・木の実・虫が自然に出て、ゆっくりが食べます', 'くさ むし きのみ はえる しぜん'],
   ['set-room',    'tank',  'お家・洞窟の中を見せる', '中にいる子を小窓で見られます', 'おうち どうくつ なか まど'],
+  ['set-roomsc',  'tank',  '小窓の大きさ', 'お家・洞窟の中を見せる小窓の大きさ', 'こまど まど おおきさ おうち どうくつ'],
   ['set-lamp',    'tank',  'ライト', '水槽のライトをタップしても切り替えられます', 'らいと でんき あかり くらい あかるい'],
   ['set-death',   'life',  '死んでしまう', 'ONだと健康0で死にます。OFFなら死なない（寿命もなし）', 'しぬ しなない いのち じゅみょう けんこう'],
   ['set-grow',    'life',  '成長する', '赤ゆ→子ゆ→おとなに育ちます。OFFなら今の姿のまま', 'せいちょう そだつ あかゆ こゆ おとな'],
@@ -37966,7 +37997,7 @@ const SHOPART_IMG = {"bg": "data:image/webp;base64,UklGRmi1AwBXRUJQVlA4IFy1AwDw8
    ・SHOPUI.on=false：10/15 朝の シート版（openYShop の もとの うごき）。YSHOP.on=false なら なにも しない
    ============================================================ */
 const SHOPUI = { on:true };
-if(typeof YSHOP==='object' && typeof YSHOP.minDays!=='number') YSHOP.minDays=3;
+if(typeof YSHOP==='object' && typeof YSHOP.minDays!=='number') YSHOP.minDays=2;   /* 11/23 nx1123_sellfree Nexus 13:35「お迎えして3日は2日に短縮」 */
 
 /* ---------- しばり：そだてた にっすう ---------- */
 if(YSHOP.on){ const _q=shQuote; shQuote=function(i){
@@ -38233,7 +38264,7 @@ function shuRender(){
   lim.hidden=true;
   if(tab==='sell'){
     const kids=shuKids(); h=kids.map(shuCardKid).join('') || '<p class="shu-empty">うれる 子が いません</p>';
-    lim.hidden=false; lim.textContent=`きょう うれるのは あと ${shSellLeft()}ひき`;
+    lim.hidden=!isFinite(shSellLeft()); lim.textContent=`きょう うれるのは あと ${shSellLeft()}ひき`;   /* 11/23 nx1123_sellfree：上限 なし の とき は 出さない */
     note.textContent=`ねだんは かしこさ・なつき・そだてた日数・おかざり などで きまります。そだてて ${YSHOP.minDays}にち から。うった子は もどってきません`;
   } else if(tab==='snack'){
     const am=SH_ITEM.amaama, n=SHP().items.amaama||0;
@@ -49685,7 +49716,7 @@ if(typeof AU_SAD!=='undefined' && AU_SAD instanceof RegExp){
 const JCAP = { on:true, g:950 };
 { const _j=jump; jump=function(v){
     try{
-      if(JCAP.on && v>0 && !M.lifted && !M.hover && !isDead() && M.state!=='tramp'){
+      if(JCAP.on && v>0 && !M.lifted && !M.hover && !isDead()){   // 11/23 bt_8930_1123_trampoline：トランポリン の 上 も（はねかえり は trampLand が M.vh を じか に 入れる ので かわらない）
         const G=M.ground||0, up=(M.h||0)-G;
         if(up>1){
           const room=v*v/(2*JCAP.g) - up;                                 // じめんから とんだ ときの たかさ まで あと どれだけ
@@ -53669,7 +53700,7 @@ if(GYTOOLS.on && typeof GYI_RUN==='object' && typeof GYI==='object'){
 
   /* ---------- どうぐの カーソル（もっている どうぐの 絵）---------- */
   { const _dc=drawToolCursor; drawToolCursor=function(g, k, x, y){
-      const m={gy_hoihoi:'hoihoi', gy_bat:'bat', gy_tape:'tape', gy_chusha:'chusha'}[k];
+      const m={gy_hoihoi:'hoihoi', gy_bat:'bat', gy_tape:'tape', gy_chusha:'chusha', gy_kabispray:'kabispray', gy_coffee:'coffee'}[k];   // 11/23 bt_cd4d_1123_kabicursor：ゆかびそくしんざい・にがにがコーヒー も どうぐ の 絵（Nexus「今後もアイテム画像をカーソルにするように」）
       if(!m) return _dc.apply(this, arguments);
       const im=gyImg(m); g.save(); g.translate(x, y);
       if(m==='bat'){ const c=batC(), sw=TOOL.gyBatSw>0 ? Math.sin((1-TOOL.gyBatSw/.25)*Math.PI) : 0;
@@ -55219,6 +55250,11 @@ if(GYKICK.on && typeof GYI==='object' && typeof GYI_RUN==='object' && typeof TOO
 
 // パッチノートの データ（tools/mk_patchnote.py が pk の section.txt から つくる・てで かえない）
 const PATCH_NOTES = [
+{
+"v": "1.7.10",
+"d": "2026/11/24",
+"t": "【変えたこと】\n・うんうんたいそうで、かしこい子はトイレの上でたいそうをして、トイレでうんうんするようにしました。ほかの子はいたところでたいそうします\n・iPad・スマホで、おうち・どうくつの中を見せる小窓の大きさを、せっていの「水槽」で変えられるようにしました\n・せっていの「追加パック」で、入れてあるパックのバージョン（ver1.6 など）が名前のよこに出るようにしました\n・ショップで子を売るとき、1日に売れる数の上限をなくしました。お迎えしてから売れるまでを3日から2日にしました\n【直したこと】\n・うんうんたいそうなど「みんなで」のとちゅうでものをおいたりうごかしたりすると、その子がぬけて見にいってしまっていた\n・うんうんたいそうのとちゅうでぬけた子が、あとからその場でうんうんしてしまっていた\n【X でいただいたご要望を入れました（ありがとうございます）】\n・うんうんたいそうのあと、かしこい子はトイレで／iPad・スマホの小窓の大きさ\n【BOOTH でご報告いただいた不具合を直しました（ご報告ありがとうございます）】\n・トランポリンであそんでいる子に「やさしいことば」をつづけてかけると、空の上までとんでいってしまっていた\n・ゆかびそくしんざい・にがにがコーヒーをえらんだとき、カーソルが小さい手のままで見えにくかった（どうぐの絵にしました）\n・ゆかびがすすんだ子のおぼうしをとっても、おぼうしをかぶった絵のままだった\n・せっていの「追加パック」に、パックのバージョンを出してほしい（ご要望・上の「変えたこと」）"
+},
 {
 "v": "1.7.9",
 "d": "2026/11/23",
@@ -66185,13 +66221,13 @@ if(ZKMONEY.on && typeof HELP!=='undefined'){
   const add=[
     ['💰','おかねの かせぎかた',
       '<p>・おかねが ふえるのは <b>ショップで 子を うる</b> と <b>くさかりの おしごと</b> の 2つ だけです（おせわ・まいにちの おれい では ふえません）。</p>'+
-      '<p>・<b>うる</b>：うえの「ショップ」→「うる」。そだてた 子を かいとって もらいます。おむかえ して <b>3にち</b> から・<b>1にち 4ひき</b> まで。さいごの 1ぴきは うれません。うった 子は もどってきません。</p>'+
+      '<p>・<b>うる</b>：うえの「ショップ」→「うる」。そだてた 子を かいとって もらいます。おむかえ して <b>2にち</b> から。さいごの 1ぴきは うれません。うった 子は もどってきません。</p>'+
       '<p>・かいとれない 子（おかざりの ない子・どゲス・ゆかびの 子・こころが こわれた子・茎が はえている子）は「ひきとり（0円）」だけです。</p>'+
       '<p>・<b>いらい</b>：ショップの「いらい」に いつも 3けん ならびます。いらいどおりの 子を うると <b>ふつうの ねだんの ×2〜3</b>（むずかしい いらい ほど たかい）。ことわると あしたまで いらいは ふえません。</p>'+
       '<p>・<b>くさかりの おしごと</b>：「あそぶ」から。ゲーム内で <b>3じかん</b> でかけて、<b>40えん ＋ かしこさ・なつき・たいりょく</b> の ぶん（いちばん おおくて 180えん）を もって かえります。よるは いけません。かえると おなかが へって すこし つかれます。ゲスな 子は サボって 0〜10えん しか もらえない ことも。</p>',
       'お金の稼ぎ方',
       '<p>・お金が増えるのは<b>ショップで子を売る</b>と<b>草刈りのお仕事</b>の2つだけです（お世話・毎日のお礼では増えません）。</p>'+
-      '<p>・<b>売る</b>：上の「ショップ」→「売る」。育てた子を買い取ってもらいます。お迎えして<b>3日</b>から・<b>1日4匹</b>まで。最後の1匹は売れません。売った子は戻ってきません。</p>'+
+      '<p>・<b>売る</b>：上の「ショップ」→「売る」。育てた子を買い取ってもらいます。お迎えして<b>2日</b>から。最後の1匹は売れません。売った子は戻ってきません。</p>'+
       '<p>・買い取れない子（お飾りのない子・どゲス・ゆかびの子・心が壊れた子・茎が生えている子）は「引き取り（0円）」だけです。</p>'+
       '<p>・<b>依頼</b>：ショップの「依頼」にいつも3件並びます。依頼どおりの子を売ると<b>普通の値段の×2〜3</b>（難しい依頼ほど高い）。断ると明日まで依頼は増えません。</p>'+
       '<p>・<b>草刈りのお仕事</b>：「遊ぶ」から。ゲーム内で<b>3時間</b>出かけて、<b>40円＋かしこさ・なつき・たいりょく</b>の分（いちばん多くて180円）を持って帰ります。夜は行けません。帰るとお腹が減って少し疲れます。ゲスな子はサボって0〜10円しかもらえないことも。</p>'],
